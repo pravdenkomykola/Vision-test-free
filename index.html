@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eye Test Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>VISION</div>
+  <div class="header-buttons">
+    <div class="home-btn" onclick="goHome()">Home</div>
+  </div>
+</header>
+<section class="hero" id="mainPage">
+  <h1>Eye Test Online</h1>
+  <p>Free near-vision screening using a Tumbling E chart.</p>
+  <div class="actions">
+    <button onclick="startVisionTest()">Start Vision Test Online</button>
+    <button onclick="startAstigmatism()">Check for signs of astigmatism</button>
+  </div>
+</section>
+
+<section id="qaSection">
+  <h2>QUESTION & ANSWER</h2>
+  <div class="qa-item">
+    <p class="q">What is the Tumbling E eye chart tests?</p>
+    <p class="a">A tumbling E chart is a vision chart that only uses E’s. As with a ‘standard’ eye chart, they get smaller as they go down the chart but they also rotate direction.tumbling E chart is used to measure visual acuity, especially when a person cannot read letters, such as young children or individuals who speak different languages.</p>
+  </div>
+<img src="q1.png" class="qa-img" alt="Tumbling E chart">
+  </div>
+  <div class="qa-item">
+    <p class="q">Understanding Your Vision Test Results<br>How to Read Your Score</p>
+    <p class="a">This vision chart uses a 2/10 scale format, which works at arm’s length (approximately 2 feet) instead of the traditional 20-foot distance used in eye doctor offices.<br>For example:<br>1)2/10 means you must stand 2 feet away to see what a person with normal vision can see from 10 feet away<br>2)2/2 means you see at 2 feet what a person with normal vision sees at 2 feet<br>2/1.5 means you see at 2 feet what a person with normal vision would need to move closer (to 1.5 feet) to see
+Score for this chart<br>2/1.5 = Perfect/excellent (20/15 equivalent)<br>2/2 = Good/normal (20/20 equivalent)<br>2/3 = Acceptable (20/30 equivalent)<br?2/4 to 2/6 = Poor (20/40 to 20/60)<br>2/8 to 2/10 = Very poor (20/80 to 20/100)</p>
+  </div>
+  <div class="qa-item">
+    <p class="q">What is myopia?</p>
+    <p class="a">Nearsightedness (myopia) is when close-up objects look clear but distant objects are blurry. For instance, you can read a map clearly but have trouble seeing well enough to drive a car. Nearsightedness is a common eye focusing disorder. It has been on the rise for several decades. It is estimated that by 2050, nearly half the people in the world will have nearsightedness.</p>
+  </div>
+<img src="q2.png" class="qa-img" alt="Miopia">
+  </div>
+  <div class="qa-item">
+    <p class="q">What is hyperopia?</p>
+    <p class="a">Farsightedness, also called hyperopia, is a refractive error. This is when the eye does not refract—or bend—light properly. A farsighted person may not notice any problems with their vision, especially when they are young.Symptoms of farsightedness is a difficulty with close tasks like reading, eye crossing in young children, squinting. A person's age and severity of their farsightedness impacts how it affects their vision. Near vision is blurry while distance vision is generally clearer.</p>
+  </div>
+<img src="q3.png" class="qa-img" alt="Hyperopia">
+  </div>
+  <div class="qa-item">
+    <p class="q">What is astigmatism?</p>
+    <p class="a">To understand astigmatism, it is helpful to think of the normal eye as evenly rounded, like a basketball. With astigmatism, the eye is egg- or oval-shaped like a North American football.
+There are two basic types of astigmatism:
+horizontal astigmatism (an eye wider than it is tall)
+vertical astigmatism (an eye taller than it is wide)
+With either type of astigmatism, near and far vision is blurry because of the eye’s irregular shape.</p>
+  </div>
+<img src="q4.png" class="qa-img" alt="Astigamtism">
+  </div>
+</section>
+
+<div id="testWrapper">
+  <div class="chart-frame" id="app">
+    <div class="page active" id="page1">
+      <p><b>Tumbling E Vision Test</b><br>Prepare for the test<br>Take off your glasses</p>
+      <button class="button" onclick="nextPage(2)">Next</button>
+    </div>
+    <div class="page" id="page2">
+      <p>Increase screen brightness<br>Press F11</p>
+      <button class="button" onclick="nextPage(3)">Next</button>
+    </div>
+    <div class="page" id="page3">
+      <p>Keep device at arm’s length</p>
+      <button class="button" onclick="nextPage(4)">Next</button>
+    </div>
+    <div class="page" id="page4">
+      <div class="face">
+        <div class="eye"><div class="pupil"></div><div class="eyelid"></div></div>
+        <div class="eye right"><div class="pupil"></div><div class="eyelid"></div></div>
+      </div>
+      <p>Cover your <b>left eye</b></p>
+      <button class="button" onclick="startTest('left')">Start Test</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
